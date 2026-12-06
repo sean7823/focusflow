@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FocusFlow - Flowbyte</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <a class="logo" href="#start" id="sound-logo">
+    <img src="logo.jpg" alt="FocusFlow Logo" width="120">
+  </a>
+
+  <nav aria-label="Hauptnavigation">
+    <a href="#produkt">Produkt</a>
+    <a href="#preise">Preise</a>
+    <a href="#about">Über uns</a>
+    <a href="#rechtliches">Rechtliches</a>
+  </nav>
+</header>
+
+<main id="start">
+
+  <section class="hero">
+    <p class="tag">Einfach planen. Besser fokussieren.</p>
+    <h1>Dein Alltag, besser organisiert.</h1>
+    <p>FocusFlow hilft dir, Aufgaben und Termine an einem Ort zu verwalten.</p>
+    <a class="button" href="#preise">Tarife ansehen</a>
+  </section>
+
+  <section id="produkt">
+    <h2>Das kann FocusFlow</h2>
+    <div class="cards">
+      <article>
+        <h3>Aufgaben</h3>
+        <p>Aufgaben erstellen und abhaken.</p>
+      </article>
+      <article>
+        <h3>Kalender</h3>
+        <p>Termine und Lernzeiten planen.</p>
+      </article>
+      <article>
+        <h3>Timer</h3>
+        <p>Mit kurzen Fokusphasen arbeiten.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="bild">
+  <h2>Gut organisiert durch den Alltag</h2>
+  <img src="lernendeperson.jpg"
+       alt="Person schreibt mit einem Stift in einen Planer"
+       class="content-image">
+  <p>Mit FocusFlow planst du deine Aufgaben und behältst den Überblick.</p>
+</section>
+
+  <section id="preise" class="tinted">
+    <h2>Unsere Tarife</h2>
+    <div class="cards">
+      <article>
+        <h3>Free</h3>
+        <p class="price">0 €</p>
+        <p>Grundfunktionen kostenlos.</p>
+        <button class="buy" data-plan="Free">Auswählen</button>
+      </article>
+      <article>
+        <h3>Premium</h3>
+        <p class="price">4,99 € / Monat</p>
+        <p>Zusätzliche Statistiken und Projekte.</p>
+        <button class="buy" data-plan="Premium">Auswählen</button>
+      </article>
+    </div>
+    <p id="shop-message" class="small" role="status" aria-live="polite">[DEMO]</p>
+  </section>
+
+  
+<section id="about">
+  <h2>Über uns</h2>
+
+  <p>
+    <strong>Flowbyte</strong> ist ein Start-up aus Wien mit einer
+    Mitarbeiterin. Ich entwickle FocusFlow für Schüler/innen,
+    Studierende und Berufstätige. Mein Geschäftsmodell basiert auf Freemium.
+  </p>
+
+  <h3>Unsere Marken</h3>
+
+  <h4>1. Wortbildmarke - FocusFlow</h4>
+  <img src="logo.jpg"
+       alt="Handgezeichnetes FocusFlow-Logo"
+       width="200">
+  <p>
+     Das handgezeichnete Logo zeigt den Namen FocusFlow
+  in einer individuellen blauen Schrift. Es steht für
+  Kreativität, Konzentration und Organisation.
+  </p>
+
+  <h4>2. Bildmarke - unser Symbol</h4>
+  <img src="bildmarke.png"
+       alt="Grafisches Symbol von FocusFlow"
+       width="150">
+  <p>
+    Das grafische Symbol steht für Fokus und Organisation.
+    Es kann auch ohne den Schriftzug FocusFlow verwendet werden.
+  </p>
+
+  <h4>3. Hörmarke - unser Erkennungston</h4>
+  <p>
+    Unser selbst komponierter Erkennungston macht FocusFlow
+    akustisch wiedererkennbar. Der Ton wird abgespielt,
+    wenn man auf das FocusFlow-Logo klickt.
+  </p>
+
+  <audio controls>
+    <source src="sound.mp3" type="audio/mpeg">
+    Dein Browser unterstützt keine Audio-Wiedergabe.
+  </audio>
+
+  <h3>Zuordnung zu den Nizza-Klassen</h3>
+
+  <p>
+    <strong>Klasse 9:</strong> Software und herunterladbare
+    Anwendungen für Aufgabenplanung und Zeitmanagement.
+  </p>
+
+  <p>
+    <strong>Klasse 42:</strong> Entwicklung und Bereitstellung
+    von Software sowie Software-Dienstleistungen im Bereich
+    Produktivität und Organisation.
+  </p>
+</section>
+
+
+  <section id="kontakt" class="tinted">
+    <h2>Kontakt</h2>
+    <p>Rea Demiri · Musterweg 12 · musteremail@hotmail.com</p>
+
+    <form id="contact-form">
+      <label for="email">Deine E-Mail</label>
+      <input id="email" type="email" required>
+
+      <label for="message">Nachricht</label>
+      <textarea id="message" rows="3" required></textarea>
+
+      <button type="submit">Absenden</button>
+    </form>
+
+    <p id="form-message" class="small" role="status" aria-live="polite">[DEMO]</p>
+  </section>
+
+  <section id="rechtliches">
+    <h2>Rechtliche Informationen</h2>
+
+    <details>
+      <summary>Lizenz</summary>
+      <p>
+        Informationen zur Linzenz finden Sie auf unserer Seite <a href="lizenz.html">Lizenz</a>.
+      </p>
+    </details>
+
+    <details>
+      <summary>Datenschutz</summary>
+      <p>
+        Verantwortlich: <strong>Flowbyte</strong><br>
+Inhaberin: Rea Demiri<br>
+Musterweg 12, Wien, Österreich<br>
+E-Mail: musteremail@hotmail.com.
+      </p>
+    </details>
+
+    <details>
+      <summary>Barrierefreiheit</summary>
+      <p>
+        <p>
+        Die Seite bietet Tastaturbedienung, sichtbare Fokusmarkierungen
+        und beschriftete Formulare. Die Barrierefreiheit wurde mit
+        WAVE/axe und durch manuelle Prüfung überprüft.
+        Die Website orientiert sich an den Anforderungen der WCAG 2.2 AA.
+        </p>
+        <p>
+        Stand der Erklärung: 6. Dezember 2026.<br>
+        Feedback: musteremail@hotmail.com
+        </p>
+      </p>
+    </details>
+
+    
+    <details>
+        <summary>Impressum</summary>
+
+        
+        <h3>Medieninhaberin und Diensteanbieterin</h3>
+        <p>
+        Rea Demiri - Flowbyte<br>
+        Musterweg 12, 1040 Wien, Österreich<br>
+        E-Mail: musteremail@hotmail.com
+        Telefon: +43 111 2345678
+        </p>
+
+        <h3>Unternehmensgegenstand</h3>
+        <p>
+        Entwicklung und Vertrieb von Software zur Aufgabenplanung,
+        Zeitorganisation und Produktivitätssteigerung.
+        </p>
+
+        <h3>Gewerbe- und berufsrechtliche Vorschriften</h3>
+        <p>
+        Dienstleistungen in der automatischen Datenverarbeitung
+        und Informationstechnik gemäß § 153 GewO 1994.<br>
+        Gewerbeordnung 1994 (GewO).<br>
+        <a href="https://www.ris.bka.gv.at">
+            Rechtsinformationssystem des Bundes
+        </a>
+        </p>
+
+        <h3>Kammer und Fachgruppe</h3>
+        <p>
+        Wirtschaftskammer Wien<br>
+        Fachgruppe Unternehmensberatung, Buchhaltung
+        und Informationstechnologie (UBIT)
+        </p>
+
+        <h3>Gewerbe- und berufsrechtliche Vorschriften</h3>
+        <p>
+        Gewerbeordnung 1994 (GewO), soweit anwendbar.<br>
+        <a href="https://www.ris.bka.gv.at">
+            Rechtsinformationssystem des Bundes
+        </a>
+        </p>
+
+
+    </details>
+
+
+    <details>
+      <summary>Urheberrecht / Medien</summary>
+      <p>
+        Informationen zu den verwendeten Medien, Urhebern und Nutzungsrechten
+        findest du auf unserer
+        <a href="urheberrecht.html">Seite zu Urheberrecht und Medien</a>.
+      </p>
+    </details>
+
+  </section>
+</main>
+
+<footer>
+  <a href="#start">FocusFlow</a> · Flowbyte · 2026
+  |
+  <a href="urheberrecht.html">Urheberrecht und Medien</a>
+  | 
+  <a href="lizenz.html">Lizenz</a>
+  |
+  <a href="datenschutz.html">Datenschutz</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
